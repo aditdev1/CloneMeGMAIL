@@ -6,6 +6,12 @@ Can't reply to everyone? Clone yourself. CloneMe builds an AI version of you tha
 ## Setup
 You need a free Groq API key first. Go to console.groq.com, sign up, and grab your key. Then open code.html and find this line near the top and replace it with your key: const GROQ_KEY = "your-key-here";
 
+## Security and privacy
+
+- Revoke and rotate any API key that has previously been committed to GitHub; removing it from current files does not remove it from Git history.
+- Use your own API key in a local copy only. Never commit it, publish the configured HTML file, or share an exported Gmail script containing it.
+- The Gmail script sends AI-generated replies automatically and transmits email content to Groq. Test with a separate account and only enable its trigger after reviewing the behavior and permissions.
+
 ## How to use
 
 ### 1. Run the chat app
