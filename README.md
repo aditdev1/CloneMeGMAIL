@@ -21,3 +21,15 @@ Go to script.google.com, paste the code into Code.gs, run saveClonePersona once 
 HTML / CSS / JS · Groq API · Llama 3.1 · Google Apps Script · Claude (Anthropic)
 
 ## Built at ACLHacks '26 — Theme: Cloning
+
+## Project recognition and scope
+
+Team hackathon prototype; Best Theme honorable mention at AcademiesHacks 2026. The repository contains the browser chat interface (`code.html`) and Gmail automation (`gmail.gs`).
+
+## Privacy and safe testing
+
+This prototype sends prompts to an external model API. Use synthetic messages and a dedicated test account. The Gmail script can send real replies automatically; review its behavior and permissions before enabling any trigger. Disable the trigger to stop automated replies. Never commit an API key, paste a real key into a shared HTML file, or deploy a browser-side key publicly. A production version should keep credentials on a trusted server and require human approval before sending email.
+
+## Limitations
+
+Generated replies can be inaccurate or misrepresent the user. No production security, accuracy or reliability benchmark is claimed.
