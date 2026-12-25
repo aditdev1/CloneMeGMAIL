@@ -18,7 +18,7 @@
 // We did the core logic and structure ourselves.
 // ============================================================
 
-var GROQ_KEY = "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";
+var GROQ_KEY = "YOUR_GROQ_API_KEY";
 var GROQ_MODEL = "llama-3.1-8b-instant"; 
 var LABEL_NAME = "CloneMe/FollowedUp";
 
